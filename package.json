@@ -1,0 +1,25 @@
+{
+  "name": "hospital-appointment-api",
+  "version": "1.0.0",
+  "description": "Hospital Appointment API using Node.js, TypeScript and Prisma",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "seed": "npx prisma db seed"
+  },
+  "prisma": {
+    "seed": "npx ts-node src/seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "prisma": "^6.19.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
